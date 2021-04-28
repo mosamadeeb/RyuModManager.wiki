@@ -4,3 +4,8 @@
   - [[Adding Loose Files]]
   - [[Adding Repacked Pars]]
   - [[Mod Naming]]
+- [[Managing Mods]]
+  - [[Installing Mods]]
+  - [[Uninstalling Mods]]
+  - [[Managing Mod Load Order]]
+- [[Supported Games]]
