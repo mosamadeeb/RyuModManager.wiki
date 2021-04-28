@@ -5,7 +5,7 @@ While you can name your mod whatever you want, your mod folder’s name must be 
 
 **Example:** You cannot include more than 2 and a half lines of Bakamitai lyrics in your mod name
 
-/Baka mitai kodomo na no ne Yume o otte kizutsuite Uso ga heta/minigame/karaoke/fumen/bakamitai_lyric.klc
+`/Baka mitai kodomo na no ne Yume o otte kizutsuite Uso ga heta/minigame/karaoke/fumen/bakamitai_lyric.klc`
 
 
 ***
