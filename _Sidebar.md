@@ -1,3 +1,6 @@
 - [[Home]]
 - [[Mod Format Info]]
   - [[Creating A New Mod]]
+  - [[Adding Loose Files]]
+  - [[Adding Repacked Pars]]
+  - [[Mod Naming]]
