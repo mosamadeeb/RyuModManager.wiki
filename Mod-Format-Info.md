@@ -2,4 +2,4 @@
 
 This wiki section will guide you to creating a mod compatible with the mod manager.
 
-You can start be reading this article: [[Creating A New Mod]].
+You can start by reading this article: [[Creating A New Mod]].
