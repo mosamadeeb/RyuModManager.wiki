@@ -9,3 +9,4 @@
   - [[Uninstalling Mods]]
   - [[Managing Mod Load Order]]
 - [[Supported Games]]
+- [[Using ".parless" Paths (For Modders)]]
