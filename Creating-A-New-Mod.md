@@ -1,5 +1,3 @@
-# Creating A New Mod
-
 This article explains the mod format used by Ryu Mod Manager, and how mods should be packed before uploading.
 
 ## General layout
