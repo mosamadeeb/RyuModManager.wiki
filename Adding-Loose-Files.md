@@ -7,6 +7,8 @@ You can also put files that were originally inside a par into a new folder with 
 
 `/MyMod/chara/lexus2/tops/c_cm_kiryu/c_cm_kiryu.gmd`
 
+***
+
 ## Non-original files
 Files do not have to originally exist in a par to be loaded. They can be new files, provided that the game has a method to load them.
 
@@ -15,6 +17,8 @@ Files do not have to originally exist in a par to be loaded. They can be new fil
 `/MyMod/chara/lexus2/tops/c_cm_nagoshi/c_cm_nagoshi.gmd`
 
 `/MyMod/db/en/character_model_model_data.bin`
+
+***
 
 ## Nested par loose files
 Loose files that were inside nested pars also work.
@@ -26,3 +30,7 @@ Loose files that were inside nested pars also work.
 you can put them as loose files inside their respective folders
 
 `/MyMod/hact_lexus2/h25210_headlock_punch/000/h25210_000_3.gmt`
+
+***
+
+Next article: [[Adding Repacked Pars]]
