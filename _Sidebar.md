@@ -1,4 +1,4 @@
-- [[Home]]
+- [[Ryu Mod Manager]]
 - [[Supported Games]]
 - [[Managing Mods]]
   - [[Installing Mods]]
