@@ -9,6 +9,6 @@
   - [[Adding Repacked Pars]]
   - [[Mod Naming]]
 - [[Using ".parless" Paths (For Mod Makers)]]
-- [[Compatiblity]]
-  - [[Supported Game Files]]
+- [[Compatibility]]
   - [[Supported Games]]
+  - [[Supported Game Files]]
