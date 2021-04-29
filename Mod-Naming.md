@@ -11,3 +11,5 @@ While you can name your mod whatever you want, your mod folder’s name must be 
 ***
 
 This is the end of the [[Mod Format Info]] section. Thanks for reading!
+
+In case you want to learn about a useful method of loading modified files without creating a mod folder, please check out [[Using ".parless" Paths (For Mod Makers)]].
