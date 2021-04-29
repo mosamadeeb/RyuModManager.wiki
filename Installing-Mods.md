@@ -40,7 +40,7 @@ In the above example, `MyNewMod` has the highest priority, and `ExampleMod` has 
 ***
 
 ## Installing the mod
-This is step is really simple. Just run `RyuModManagerCLI.exe` by double-clicking on it, and wait for the mods to be processed by the mod manager.
+This step is really simple. Just run `RyuModManagerCLI.exe` by double-clicking on it, and wait for the mods to be processed by the mod manager.
 
 If you have done all of the previous steps correctly, you will be able to see the new mod applied when the game is launched.
 
