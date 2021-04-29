@@ -9,5 +9,5 @@
   - [[Adding Loose Files]]
   - [[Adding Repacked Pars]]
   - [[Mod Naming]]
-- [[Using ".parless" Paths (For Modders)]]
+- [[Using ".parless" Paths (For Mod Makers)]]
 
