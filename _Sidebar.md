@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Supported Games]]
 - [[Managing Mods]]
   - [[Installing Mods]]
   - [[Uninstalling Mods]]
@@ -10,4 +9,6 @@
   - [[Adding Repacked Pars]]
   - [[Mod Naming]]
 - [[Using ".parless" Paths (For Mod Makers)]]
-
+- [[Compatiblity]]
+  - [[Supported Game Files]]
+  - [[Supported Games]]
