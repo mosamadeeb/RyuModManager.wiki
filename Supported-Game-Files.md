@@ -6,7 +6,7 @@ All PAR archives. Any loose files that were originally inside a par will be load
 ***
 
 ## Supported file types
-ALL games files, except .usm movies for all games, and .cpk/.hca/.adx audio files in Old Engine only.
+ALL games files, except .usm movies for all games, and .cpk/.hca/.adx/.awb audio files in Old Engine only.
 
 Please refer to the [Current Limitations](https://github.com/SutandoTsukai181/YakuzaParless#current-limitations) section in the Parless readme for more info.
 
