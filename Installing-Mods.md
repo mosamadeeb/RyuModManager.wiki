@@ -7,7 +7,9 @@ This step needs to be done only once.
 Before installing your first mod, make sure that your game's path is ready. Open the game's directory (most of the time it is `C:\Program Files (x86)\Steam\steamapps\common\<GAME NAME>`) and create a new folder called `mods`. This folder should be put in the same directory that contains the `\data\` folder and the game's EXE file.
 
 ### Installing Ryu Mod Manager
-Download the [latest version](/SutandoTsukai181/RyuModManager/releases/latest) of the mod manager and unpack it into your game's directory. The release zip will contain all the files necessary for mod installation. The ones you should focus on when installing a mod are **RyuModManagerCLI.exe** and **ModLoadOrder.txt**.
+Download the [latest version](/SutandoTsukai181/RyuModManager/releases/latest) of the mod manager and unpack it into your game's directory. The release zip will contain all the files necessary for mod installation. The ones you should focus on when installing a mod are **RyuModManagerCLI.exe** and **ModLoadOrder.txt**
+
+**Note:** If `ModLoadOrder.txt` does not exist in the release zip, you can create a new empty txt file. 
 
 ***
 
