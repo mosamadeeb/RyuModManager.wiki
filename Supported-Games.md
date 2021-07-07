@@ -10,3 +10,6 @@ Ryu Mod Manager was tested on the Steam versions only. Other versions of the gam
 - Yakuza 4 Remastered
 - Yakuza 5 Remastered
 - Yakuza 6
+- Virtua Fighter eSports
+
+Note: Only the Dragon Engine aspect of VF eSports is supported. Original files inside the `vf5fs` folder are NOT supported.
