@@ -4,7 +4,7 @@ This article explains how to install a mod. Please check the [[Supported Games]]
 This step needs to be done only once.
 
 ### Installing Ryu Mod Manager
-Download the [latest version](/SutandoTsukai181/RyuModManager/releases/latest) of the mod manager. Unpack the zip into your game's directory (most of the time it is `C:\Program Files (x86)\Steam\steamapps\common\<GAME-NAME>`). The **RyuModManagerCLI.exe** file should be put in the same directory that contains the `data` folder and the game's EXE file. For Yakuza 0 and Kiwami, the zip should be unpacked into the `media` folder. For Yakuza 5, it should be unpacked into the `main` folder.
+Download the [latest version](/SutandoTsukai181/RyuModManager/releases/latest) of the mod manager. Unpack the zip into your game's directory (most of the time it is `C:\Program Files (x86)\Steam\steamapps\common\<GAME-NAME>`). The **RyuModManagerCLI.exe** file and the other files should be put in the same directory that contains the `data` folder and the game's EXE file. For Yakuza 0 and Kiwami, the zip should be unpacked into the `media` folder. For Yakuza 5, it should be unpacked into the `main` folder.
 
 ### Setting up the configuration files
 Run **RyuModManagerCLI.exe** once, without any mods installed. This will generate all the files necessary for mod installation. After running it, you should have these files:
