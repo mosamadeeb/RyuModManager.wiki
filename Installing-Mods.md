@@ -44,7 +44,7 @@ To install a mod from the Nexus mods site, just click on the **Mod Manager Downl
 ### Packed mods (ZIP)
 To install a mod from a ZIP, drag the ZIP file into the Mods tab of Vortex and the mod will be installed.
 
-If the button is not there or if Vortex shows an error when installing the mod, then the mod might be unsupported. In that case, you can try following [these instructions](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#usage) to convert the mod to be supported by RyuModManager.
+If the **Mod Manager Download** button is not there or if Vortex shows an error when installing the mod, then the mod might be unsupported. In that case, you can try following [these instructions](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#usage) to convert the mod to be supported by RyuModManager.
 
 After you're done with this step, you can run the game and your mods will be installed automatically!
 
