@@ -9,6 +9,8 @@ Vortex does not have a defined mod load order. Instead, it has a **Conflicts** m
 ## Resolving conflicts
 In the case there is a conflict, Vortex will notify you about it, and you will have to open the **Conflicts** menu and choose the priority of the conflicting mods. Simply set one mod to be "before" or "after" the other one, and the conflict will be resolved. Keep in mind that when conflicts happen, there's a big chance that the mods will not fully work as intended. 
 
+***
+
 # Method B: Manual Installation
 Follow this method if you installed your mods manually.
 
