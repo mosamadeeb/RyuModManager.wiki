@@ -8,7 +8,7 @@
   - [[Adding Loose Files]]
   - [[Adding Repacked Pars]]
   - [[Mod Naming]]
-- [[Using ".parless" Paths (For Mod Makers)]]
+- [[Using ".parless" Paths (For Mod Creators)]]
 - [[Compatibility]]
   - [[Supported Games]]
   - [[Supported Game Files]]
