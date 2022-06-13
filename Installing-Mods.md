@@ -4,24 +4,23 @@ This article explains how to install a mod. Please check the [[Supported Games]]
 This step needs to be done only once.
 
 ### Installing Ryu Mod Manager
-Download the [latest version](/SutandoTsukai181/RyuModManager/releases/latest) of the mod manager. Unpack the zip into your game's directory (most of the time it is `C:\Program Files (x86)\Steam\steamapps\common\<GAME-NAME>`). The **RyuModManagerCLI.exe** file and the other files in the zip should be put in the same directory that contains the `data` folder and the game's EXE file. For Yakuza 0 and Kiwami, the zip should be unpacked into the `media` folder. For Yakuza 5, it should be unpacked into the `main` folder.
+Download the [latest version](/SutandoTsukai181/RyuModManager/releases/latest) of the mod manager. Unpack the zip into your game's directory (most of the time it is `C:\Program Files (x86)\Steam\steamapps\common\<GAME-NAME>`). The **RyuModManager.exe** file and the other files in the zip should be put in the same directory that contains the `data` folder and the game's EXE file. For Yakuza 0 and Kiwami, the zip should be unpacked into the `media` folder. For Yakuza 5, it should be unpacked into the `main` folder.
 
 ### Setting up the configuration files
-Run **RyuModManagerCLI.exe** once, without any mods installed. This will generate all the files necessary for mod installation. After running it, you should have these files:
+Run **RyuModManager.exe** once, without any mods installed. This will generate the files/folders necessary for mod installation. After running it, you should have these in your game folder:
 
-- **ModLoadOrder.txt**: Used for adding mods and managing load order.
 - **YakuzaParless.ini**: Used for configuring the mod loader.
 - "**mods**" folder: Downloaded mods will be unpacked in this folder, where each mod is inside its own folder.
 
 ***
 
 # Installing mods
-Only one method needs to be followed. You can either install mods using [Vortex](https://www.nexusmods.com/about/vortex/), or install them manually.
+Only one method needs to be followed. You can either install mods using [Vortex](https://www.nexusmods.com/about/vortex/), using [Mod Organizer](https://www.nexusmods.com/skyrimspecialedition/mods/6194?tab=files), or manually.
 
-# Method A (Recommended): Vortex
+### **Manually unpacking mods to the `\mods\` folder is NOT required for methods A and B.**
+
+# Method A (Simplest method): Vortex
 This method uses [Vortex](https://www.nexusmods.com/about/vortex/) to automatically set up everything when installing mods.
-
-### **Adding the mod's name to the TXT and unpacking the mod to the `\mods\` folder is NOT required with this method.**
 
 ## A.1) Installing Vortex
 
@@ -33,54 +32,61 @@ In Vortex, go to the **Games** tab and you will find your installed Yakuza games
 
 Go over each game you want to install mods for, and click **Manage**. Vortex will ask you to download the support extension. This needs to be done for each game you want to add Vortex support to. After downloading all extensions, you should restart Vortex.
 
-Alternatively, if you don't want to install the extensions from inside Vortex, you can download the support extensions from Nexus using the [links here](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#installing).
+Alternatively, if you don't want to install the extensions from inside Vortex, you can download the support extensions from Nexus using the [links here](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#vortex).
 
 ## A.3) Installing mods using Vortex
-You can install mods either from [Nexus mods](https://www.nexusmods.com), or from a zip file (e.g. from the Discord server). All mods supported by RyuModManager are also supported by Vortex.
-
-### Nexus Mods
-To install a mod from the Nexus mods site, just click on the **Mod Manager Download** button and the mod will be installed by Vortex.
-
-### Packed mods (ZIP)
-To install a mod from a ZIP, drag the ZIP file into the Mods tab of Vortex and the mod will be installed.
-
-If the **Mod Manager Download** button is not there or if Vortex shows an error when installing the mod, then the mod might be unsupported. In that case, you can try following [these instructions](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#usage) to convert the mod to be supported by RyuModManager.
-
-After you're done with this step, you can run the game and your mods will be installed automatically!
+**Please refer to step [[B.3)|Installing Mods#B.3) Installing mods using Vortex/Mod Organizer]]**
 
 ***
 
-# Method B: Manual Installation
+# Method B (Recommended method): Mod Organizer
+This method uses [Mod Organizer](https://github.com/ModOrganizer2/modorganizer) to take care of your mod load order
+
+## B.1) Installing Mod Organizer
+
+Download [Mod Organizer's latest release](https://github.com/ModOrganizer2/modorganizer/releases/latest). The file to download should end with `.exe` (for example, `Mod.Organizer-2.4.4.exe`). That file is an installer, and will install Mod Organizer for you. **Make sure to note the install path of Mod Organizer in this step**.
+
+## B.2) Setting up Mod Organizer for Yakuza games
+
+Before running Mod Organizer, you need to download [the Yakuza support plugins](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins/releases/latest) for it. Follow the instructions in that link to install the plugins. You will need to go to the Mod Organizer directory, which is the install path from the previous step. After running Mod Organizer, you will be able to select your Yakuza games from a list. If you cannot see them, you can manually browse for each game's directory.
+
+Please read these [additional notes](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#mod-organizer-1) about using Mod Organizer with Ryu Mod Manager.
+
+## B.3) Installing mods using Vortex/Mod Organizer
+You can install mods either from [Nexus mods](https://www.nexusmods.com), or from a zip file (e.g. from the Discord server). All mods supported by Ryu Mod Manager are also supported by Vortex and Mod Organizer.
+
+### Nexus Mods
+To install a mod from the Nexus mods site, just click on the **Mod Manager Download** button and the mod will be installed by Vortex/Mod Organizer.
+
+### Packed mods (ZIP)
+**Vortex:** To install a mod from a ZIP, drag the ZIP file into the Mods tab of Vortex and the mod will be installed.
+**Mod Organizer:** Go to `File -> Install Mods` from the menu bar (or click the second icon from the top left). Browse to the ZIP file of the mod and select it.
+
+If the **Mod Manager Download** button is not there or if Vortex/Mod Organizer shows an error when installing the mod, then the mod might be unsupported. In that case, you can try following [these instructions](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#vortex-1) to convert the mod to be supported by Ryu Mod Manager.
+
+After you're done with this step, you can run the game and your mods will be applied automatically!
+
+***
+
+# Method C: Manual Installation
 This method involves manually unpacking the mod and adding it to the load order.
 
-## B.1) Unpacking the mod
+## C.1) Unpacking the mod
 Unpack the mod into your `\mods\` folder in the game's directory. If done correctly, your mods folder should have something similar to the following example:
 
 `\mods\ExampleMod\<mod files>`
 
 where `\mods\` is in the same directory as the game's executable file. The mod's files will be inside a single folder, in this case called `ExampleMod`. If the archive you unpacked contained a lot of files/folders in its root, put them all inside a single folder in `\mods\` and rename that folder to have the name of the mod.
 
-## B.2) Adding the mod
+## C.2) Installing the mod
 
-### Adding the mod to the mod list
-Open the `ModLoadOrder.txt` file which was generated by the mod manager. Add your mod's name to the file on a single line. Here, the "mod's name" is the name of the folder that you put inside `\mods\`. The line should only contain the mod folder's name.
+### The mod is installed now. Simply unpacking a mod to the `\mods\` directory will install it, and the mod should be applied next time you run the game.
 
-**Example:** `ModLoadOrder.txt` with 3 mods inside. Each of these mods has a folder with its name inside the `\mods\` directory.
-```
-ExampleMod
-ExampleMod2
-MyNewMod
-```
+If you want to manage the mod, continue reading.
 
 ### Managing the mod load order
-The line where you add the mod's name inside `ModLoadOrder.txt` determines the load order of its files. The LAST mod in the list has the HIGHEST priority. So in case of some file conflicts between mods, the mod with the highest priority will have its files guaranteed to be loaded.
+Run `RyuModManager.exe` and you will see the list of installed mods. You can toggle the checkbox in front of each mod to enable/disable it, and you can use the buttons on the right side to move mods up/down the load order. Multiple mods can be selected at once by holding Ctrl and selecting individual mods, or holding Shift to select all mods inside a range.
 
-In the above example, `MyNewMod` has the highest priority, and `ExampleMod` has the lowest priority.
+The load order is represented in terms of priority, ascendingly. The LAST mod in the list has the HIGHEST priority. So in case of some file conflicts between mods, the mod with the highest priority will have its files guaranteed to be loaded.
 
-## B.3) Installing the mod
-This step is really simple. Just run `RyuModManagerCLI.exe` by double-clicking on it, and wait for the mods to be processed by the mod manager.
-
-If you have done all of the previous steps correctly, you will be able to see the new mod applied when the game is launched.
-
-### Important note about this step
-This step needs to be done again whenever a new mod is installed/uninstalled, or whenever the `ModLoadOrder.txt` file is modified. Simply run `RyuModManagerCLI.exe` once before launching the game after making one of these changes, and the mods will be applied.
+![example image](https://cdn.discordapp.com/attachments/762034055667122216/984609360409927680/unknown.png)
