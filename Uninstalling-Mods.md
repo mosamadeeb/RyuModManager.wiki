@@ -3,19 +3,26 @@ This article explains how to uninstall a mod. Follow the same method you used fo
 # Method A: Vortex
 Follow this method if you installed your mods using Vortex.
 
-## A.1) Uninstall the mod from Vortex
-Simply right click on the mod you want to remove in Vortex and click Uninstall. Vortex should take care of everything.
+## Uninstall the mod from Vortex
+Simply right click on the mod you want to remove in Vortex and click Uninstall. Vortex should take care of everything. You can alternatively just disable the mod.
 
 ***
 
-# Method B: Manual Installation
-Follow this method if you installed your mods manually.
+# Method B: Mod Organizer
+Follow this method if you installed your mods using Mod Organizer.
 
-## B.1) Remove the mod from ModLoadOrder.txt
-This step should be done whenever a mod is uninstalled. Just remove the line with the mod's name.
+## Uninstall the mod from Mod Organizer
+Right click on the mod you want to remove and click `Remove Mod...`
 
-## B.2) Delete the mod
-Open the `\mods\` folder inside your game's directory and delete the folder of the mod you want to uninstall.
+You can alternatively just disable the mod by unticking the checkbox next to it.
 
-## B.3) Applying the new load order (IMPORTANT)
-After uninstalling a mod, some other mods can have files that were overridden by files in the uninstalled mod. These files will not be loaded until the new load order is applied. To do this, simply run `RyuModManagerCLI.exe` again and wait for the changes to be applied.
+***
+
+# Method C: Manual Installation
+Follow this method if you installed your mods manually. If you don't want to use a mod anymore, then you can either disable the mod or completely uninstall it.
+
+## [Disable] Disable the mod in Ryu Mod Manager GUI
+Run `RyuModManager.exe` and untick the checkbox next to the mod that you went to disable. This will disable the mod, although it will not remove it from your `\mods\` folder.
+
+## [Uninstall] Delete the mod
+If you want to completely uninstall a mod, just open the `\mods\` folder inside your game's directory and delete the folder of the mod.
