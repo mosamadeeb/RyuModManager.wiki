@@ -26,11 +26,6 @@ and not like this
 
 `/MyMod v1.0.zip/battle_lexus2/fighter_command.cfc`
 
-***
-
-## Installing the mod
-For users to use your mod, all they have to do is unpack your zip into their `/mods/` folder inside the game path, add the mod’s name to the **ModLoadOrder.txt** file, and run **RyuModManagerCLI** to generate the mod load order (MLO) file used by [**Parless**](https://github.com/SutandoTsukai181/YakuzaParless). After that, the mods will be loaded whenever the game is launched.
-
 
 ***
 
