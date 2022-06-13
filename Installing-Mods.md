@@ -96,4 +96,4 @@ Remember to click **Save** after you're done with modifying the load order, or y
 
 Example image of the Ryu Mod Manager mod list:
 
-![example image](https://cdn.discordapp.com/attachments/762034055667122216/984609360409927680/unknown.png)
+<img src="https://cdn.discordapp.com/attachments/762034055667122216/984609360409927680/unknown.png" alt="example image" width="400"/>
