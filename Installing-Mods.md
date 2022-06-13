@@ -15,7 +15,7 @@ Run **RyuModManager.exe** once, without any mods installed. This will generate t
 ***
 
 # Installing mods
-Only one method needs to be followed. You can install mods either using [[Vortex (method A)|Installing Mods#Method A (Simplest method): Vortex]], using [[Mod Organizer (method B)|Installing Mods#Method B (Recommended method): Mod Organizer]], or manually.
+Only one method needs to be followed. You can install mods either using [[Vortex (method A)|Installing-Mods#method-a-simplest-method-vortex]], using [[Mod Organizer (method B)|Installing-Mods#method-b-recommended-method-mod-organizer]], or manually.
 
 ### **Manually unpacking mods to the `\mods\` folder is NOT required for methods A and B.**
 
@@ -34,13 +34,12 @@ Go over each game you want to install mods for, and click **Manage**. Vortex wil
 
 Alternatively, if you don't want to install the extensions from inside Vortex, you can download the support extensions from Nexus using the [links here](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#vortex).
 
-## A.3) Installing mods using Vortex
-**Please refer to step [[B.3)|Installing Mods#B.3) Installing mods using Vortex/Mod Organizer]]**
+## A.3) Installing mods using Vortex: Please refer to step [[B.3)|Installing-Mods#b3-installing-mods-using-vortexmod-organizer]]
 
 ***
 
 # Method B (Recommended method): Mod Organizer
-This method uses [Mod Organizer](https://github.com/ModOrganizer2/modorganizer). This is the recommended method because Mod Organizer allows more freedom with installing and managing mods. There is support for multiple profiles (multiple mod lists), automatic fixing of unsupported mods, importing existing mods from RMM `\mods\` directory, and seeing conflicts between mods to organize load order in a better way.
+This method uses [Mod Organizer](https://github.com/ModOrganizer2/modorganizer). This is the recommended method because Mod Organizer allows more freedom with installing and managing mods. There is support for multiple profiles (multiple mod lists), automatic fixing of unsupported mods, importing existing mods from RMM `\mods\` directory, and seeing conflicts between mods to make organizing load order easier.
 
 Mod Organizer also shows all modded files that are being loaded in an organized way, which makes it very useful for mod creators to manage compatibility with other mods.
 
