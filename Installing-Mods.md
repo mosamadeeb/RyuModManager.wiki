@@ -92,6 +92,8 @@ Run `RyuModManager.exe` and you will see the list of installed mods. You can tog
 
 The load order is represented in terms of priority, ascendingly. The LAST mod in the list has the HIGHEST priority. So in case of some file conflicts between mods, the mod with the highest priority will have its files guaranteed to be loaded.
 
+Remember to click **Save** after you're done with modifying the load order, or your changes won't be saved.
+
 Example image of the Ryu Mod Manager mod list:
 
 ![example image](https://cdn.discordapp.com/attachments/762034055667122216/984609360409927680/unknown.png)
