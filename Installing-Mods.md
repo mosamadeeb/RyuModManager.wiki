@@ -15,7 +15,7 @@ Run **RyuModManager.exe** once, without any mods installed. This will generate t
 ***
 
 # Installing mods
-Only one method needs to be followed. You can install mods either using [[Vortex (method A)|Installing-Mods#method-a-simplest-method-vortex]], using [[Mod Organizer (method B)|Installing-Mods#method-b-recommended-method-mod-organizer]], or manually.
+Only one method needs to be followed. You can install mods either using [[Vortex (method A)|Installing-Mods#method-a-simplest-method-vortex]], using [[Mod Organizer (method B)|Installing-Mods#method-b-recommended-method-mod-organizer]], or [[manually (method C)|Installing-Mods#method-c-manual-installation]].
 
 ### **Manually unpacking mods to the `\mods\` folder is NOT required for methods A and B.**
 
