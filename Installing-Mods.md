@@ -15,7 +15,7 @@ Run **RyuModManager.exe** once, without any mods installed. This will generate t
 ***
 
 # Installing mods
-Only one method needs to be followed. You can either install mods using [Vortex](https://www.nexusmods.com/about/vortex/), using [Mod Organizer](https://www.nexusmods.com/skyrimspecialedition/mods/6194?tab=files), or manually.
+Only one method needs to be followed. You can install mods either using [[Vortex (method A)|Installing Mods#Method A (Simplest method): Vortex]], using [[Mod Organizer (method B)|Installing Mods#Method B (Recommended method): Mod Organizer]], or manually.
 
 ### **Manually unpacking mods to the `\mods\` folder is NOT required for methods A and B.**
 
@@ -40,7 +40,9 @@ Alternatively, if you don't want to install the extensions from inside Vortex, y
 ***
 
 # Method B (Recommended method): Mod Organizer
-This method uses [Mod Organizer](https://github.com/ModOrganizer2/modorganizer) to take care of your mod load order
+This method uses [Mod Organizer](https://github.com/ModOrganizer2/modorganizer). This is the recommended method because Mod Organizer allows more freedom with installing and managing mods. There is support for multiple profiles (multiple mod lists), automatic fixing of unsupported mods, importing existing mods from RMM `\mods\` directory, and seeing conflicts between mods to organize load order in a better way.
+
+Mod Organizer also shows all modded files that are being loaded in an organized way, which makes it very useful for mod creators to manage compatibility with other mods.
 
 ## B.1) Installing Mod Organizer
 
@@ -53,6 +55,8 @@ Before running Mod Organizer, you need to download [the Yakuza support plugins](
 Please read these [additional notes](https://github.com/SutandoTsukai181/vortex_mo2_yakuza_plugins#mod-organizer-1) about using Mod Organizer with Ryu Mod Manager.
 
 ## B.3) Installing mods using Vortex/Mod Organizer
+**This step applies to both Vortex and Mod Organizer (Methods A and B)**
+
 You can install mods either from [Nexus mods](https://www.nexusmods.com), or from a zip file (e.g. from the Discord server). All mods supported by Ryu Mod Manager are also supported by Vortex and Mod Organizer.
 
 ### Nexus Mods
@@ -69,7 +73,7 @@ After you're done with this step, you can run the game and your mods will be app
 ***
 
 # Method C: Manual Installation
-This method involves manually unpacking the mod and adding it to the load order.
+This method involves manually unpacking the mod and using Ryu Mod Manager GUI.
 
 ## C.1) Unpacking the mod
 Unpack the mod into your `\mods\` folder in the game's directory. If done correctly, your mods folder should have something similar to the following example:
@@ -89,4 +93,5 @@ Run `RyuModManager.exe` and you will see the list of installed mods. You can tog
 
 The load order is represented in terms of priority, ascendingly. The LAST mod in the list has the HIGHEST priority. So in case of some file conflicts between mods, the mod with the highest priority will have its files guaranteed to be loaded.
 
+Example image of the Ryu Mod Manager mod list:
 ![example image](https://cdn.discordapp.com/attachments/762034055667122216/984609360409927680/unknown.png)
